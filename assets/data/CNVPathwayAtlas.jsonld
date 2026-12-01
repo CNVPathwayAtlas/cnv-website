@@ -13,7 +13,7 @@
    "name": "CNVPathwayAtlas",
    "description": "Curated rare copy number variants (CNVs) linked to Orphanet disorders, HPO phenotypes, HGNC genes and WikiPathways molecular pathways.",
    "url": "https://cnvpathwayatlas.github.io/cnv-website/",
-   "version": "v_2026-10-22",
+   "version": "v_2026-12-01",
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "keywords": [
     "copy number variation",
@@ -29144,7 +29144,7 @@
      "@id": "https://identifiers.org/hgnc:4440",
      "identifier": "HGNC:4440",
      "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4440",
-     "description": "glycoprotein Ib platelet subunit beta",
+     "description": "glycoprotein platelet surface receptor subunit Ib beta",
      "sameAs": [
       "https://identifiers.org/ncbigene:2812",
       "https://identifiers.org/ensembl:ENSG00000203618",

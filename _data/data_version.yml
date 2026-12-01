@@ -1,4 +1,135 @@
-version: v_2026-10-22
-retrieved: '2026-10-22'
+version: v_2026-12-01
+retrieved: '2026-12-01'
 orphadata_release: '2026-06-23'
-hgnc_release: '2026-10-16'
+orphadata:
+  definitions:
+    release: '2026-06-23'
+    version: 1.3.42 / 4.1.8 [2025-03-03]
+    url: https://www.orphadata.com/data/xml/en_product1.xml
+  phenotypes:
+    release: '2026-06-23'
+    version: 1.3.42 / 4.1.8 [2025-03-03]
+    url: https://www.orphadata.com/data/xml/en_product4.xml
+  prevalence:
+    release: '2026-06-23'
+    version: 1.3.42 / 4.1.8 [2025-03-03]
+    url: https://www.orphadata.com/data/xml/en_product9_prev.xml
+hgnc_release: '2026-12-01'
+hgnc_url: https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+hpo_release: v2026-09-01
+hpo_url: https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/hp.json
+wikipathways:
+  WP3998:
+    revision: WP3998_r140063
+    last_modified: '20250721'
+  WP4657:
+    revision: WP4657_r142436
+    last_modified: '20260209'
+  WP4905:
+    revision: WP4905_r140827
+    last_modified: '20251029'
+  WP4906:
+    revision: WP4906_r140358
+    last_modified: '20250814'
+  WP4932:
+    revision: WP4932_r140747
+    last_modified: '20251019'
+  WP4940:
+    revision: WP4940_r140408
+    last_modified: '20250818'
+  WP4942:
+    revision: WP4942_r139128
+    last_modified: '20250522'
+  WP4949:
+    revision: WP4949_r140507
+    last_modified: '20250903'
+  WP4950:
+    revision: WP4950_r139952
+    last_modified: '20250713'
+  WP5221:
+    revision: WP5221_r140829
+    last_modified: '20251029'
+  WP5222:
+    revision: WP5222_r142546
+    last_modified: '20260318'
+  WP5223:
+    revision: WP5223_r140831
+    last_modified: '20251029'
+  WP5224:
+    revision: WP5224_r140536
+    last_modified: '20250909'
+  WP5287:
+    revision: WP5287_r139902
+    last_modified: '20250710'
+  WP5345:
+    revision: WP5345_r134459
+    last_modified: '20240722'
+  WP5346:
+    revision: WP5346_r140364
+    last_modified: '20250815'
+  WP5348:
+    revision: WP5348_r142466
+    last_modified: '20260222'
+  WP5352:
+    revision: WP5352_r142547
+    last_modified: '20260318'
+  WP5362:
+    revision: WP5362_r134655
+    last_modified: '20240724'
+  WP5365:
+    revision: WP5365_r140193
+    last_modified: '20250806'
+  WP5366:
+    revision: WP5366_r134450
+    last_modified: '20240722'
+  WP5367:
+    revision: WP5367_r129307
+    last_modified: '20240326'
+  WP5376:
+    revision: WP5376_r140825
+    last_modified: '20251029'
+  WP5380:
+    revision: WP5380_r140549
+    last_modified: '20250912'
+  WP5381:
+    revision: WP5381_r134446
+    last_modified: '20240721'
+  WP5399:
+    revision: WP5399_r134656
+    last_modified: '20240724'
+  WP5401:
+    revision: WP5401_r140836
+    last_modified: '20251029'
+  WP5402:
+    revision: WP5402_r140041
+    last_modified: '20250720'
+  WP5405:
+    revision: WP5405_r140819
+    last_modified: '20251029'
+  WP5406:
+    revision: WP5406_r140821
+    last_modified: '20251029'
+  WP5407:
+    revision: WP5407_r140040
+    last_modified: '20250720'
+  WP5408:
+    revision: WP5408_r134535
+    last_modified: '20240722'
+  WP5409:
+    revision: WP5409_r134420
+    last_modified: '20240721'
+  WP5412:
+    revision: WP5412_r140838
+    last_modified: '20251029'
+  WP5502:
+    revision: WP5502_r142414
+    last_modified: '20260205'
+  WP5510:
+    revision: WP5510_r139934
+    last_modified: '20250712'
+  WP5546:
+    revision: WP5546_r140338
+    last_modified: '20250811'
+  WP5566:
+    revision: WP5566_r141133
+    last_modified: '20251103'

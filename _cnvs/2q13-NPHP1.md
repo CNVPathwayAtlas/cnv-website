@@ -38,6 +38,7 @@ genes:
   in_pathway: true
 wikipathways_id: WP5399
 pathway_name: NPHP1 deletion syndrome
+pathway_revision: WP5399_r134656
 orphadata: []
-data_version: v_2026-10-22
+data_version: v_2026-12-01
 ---

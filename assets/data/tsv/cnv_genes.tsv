@@ -360,7 +360,7 @@ cnv	symbol	input_symbol	name	hgnc_id	entrez_id	ensembl_id	uniprot_id	omim_id	loc
 22q11.21	CDC45		cell division cycle 45	HGNC:1739	8318	ENSG00000093009	O75419	603465	protein-coding gene	True
 22q11.21	CLDN5		claudin 5	HGNC:2047	7122	ENSG00000184113	O00501	602101	protein-coding gene	True
 22q11.21	SEPTIN5		septin 5	HGNC:9164	5413	ENSG00000184702	Q99719	602724	protein-coding gene	True
-22q11.21	GP1BB		glycoprotein Ib platelet subunit beta	HGNC:4440	2812	ENSG00000203618	P13224	138720	protein-coding gene	True
+22q11.21	GP1BB		glycoprotein platelet surface receptor subunit Ib beta	HGNC:4440	2812	ENSG00000203618	P13224	138720	protein-coding gene	True
 22q11.21	TBX1		T-box transcription factor 1	HGNC:11592	6899	ENSG00000184058	O43435	602054	protein-coding gene	True
 22q11.21	GNB1L		G protein subunit beta 1 like	HGNC:4397	54584	ENSG00000185838	Q9BYB4	610778	protein-coding gene	True
 22q11.21	RTL10		retrotransposon Gag like 10	HGNC:26112	79680	ENSG00000215012	Q7L3V2	620751	protein-coding gene	True
